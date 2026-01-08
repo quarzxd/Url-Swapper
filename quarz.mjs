@@ -116,7 +116,7 @@ const rl = readline.createInterface({
 });
 
 function confirmAction() {
-  rl.question('Enter Tusuna Basin', async () => {
+  rl.question('Press Enter', async () => {
     await deleteInvite();
     patchVanityUrl();
     rl.close();
@@ -148,3 +148,4 @@ async function patchVanityUrl() {
 }
 
 requestTicket1();
+
